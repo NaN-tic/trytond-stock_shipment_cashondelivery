@@ -101,3 +101,11 @@ msgstr "Configuració - Tipus de pagaments venta"
 msgctxt "view:stock.shipment.out:"
 msgid "Carrier Delivery"
 msgstr "Lliurament transportista"
+
+msgctxt "model:sale.configuration-sale.payment.type,string:"
+msgid "Sale Configuration - Sale Payment Type"
+msgstr "Configuració de vendes - Tipus de pagament"
+
+msgctxt "view:stock.shipment.out:"
+msgid "Carrier CashOnDelivery"
+msgstr "Pagament contra reemborsament al transportista"
